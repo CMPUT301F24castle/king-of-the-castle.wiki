@@ -1,3 +1,18 @@
-|Header| Test|
---------------
-|Test1| Test2|
+| **Class Name**     | **Responsibilities**                                                                                     | **Collaborators**                                                                 |
+|--------------------|----------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
+| **Event**          | Stores event details: title, description, facility location/name, dates, capacity (max number of participants), Barcode, Waitlist of entrants | Facilities, Barcode, Organizer, entrantList                             |
+| **Barcode**        | Generates and stores QR code for events                                                                   | Event (links QR code to event information), eventList                             |
+| **eventList**      | Collection/list of Events                                                                                | Event                                                   |
+| **eventListView (adapter)**  | Updates event list view                                                                                  | eventList                                                      |
+| **User** (abstract)| Stores user information: name, email, phone, device ID                                                    | None                                                                             |
+| **Admin**(extends user)   | Be able to remove the following: events, entrants, images, and facilities that violate app policy, Admin key | Event, eventList, Entrant, entrantList, Facilities, User              |
+| **Entrant** (extends User)  |  Be able to add a profile picture                                                           | User, Notification, Event                                                        |
+| **Organizer** (extends User) |  Be able to create a new event + generate QR code, View entrant list                        | Event, Barcode, waitList, Notification                                           |
+| **Lotto** (interface)| Method for selecting entrants from waiting list; Add selected entrants to the final list               | waitList, entrantList                                                |
+| **Facilities**          | Facility details: name, location      | None   |
+| **entrantList**    | List of entrants chosen for the event                                                                     | Entrant                                               |
+| **entrantListView** (adapter) | Updates entrant list view                                                                                 | entrantList                                                                      |
+| **waitList**       | List of all entrants on the waitlist; Methods to add or remove entrants                                    | Entrant                                                 |
+| **waitListView**  (adapter)  | Updates waitlist view                                                                                     | None                                                                             |
+| **Notification**   | Generates confirmation notification with the event name and status of entrant                             | Invitation                                                                       |
+| **Invitation**     | Content of notification                                                                                   | None                                                                             |
