@@ -1,5 +1,3 @@
-[Project Meeting Minutes Document](https://docs.google.com/document/d/1qFGLSSMAFtxMA78vkhSbUVb5F_3G7eRxttm1RLpuS5Q/edit?usp=sharing)
-
 ### Project Part 2 Planning \- October 8, 2024
 
 Present: Albert, Marko, Tiandra, Diya, Jenna  
