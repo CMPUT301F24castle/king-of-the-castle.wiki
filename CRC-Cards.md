@@ -44,8 +44,7 @@
 
 | **Class Name**     | **Responsibilities**                                                                                     | **Collaborators**                                                                 |
 |--------------------|----------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
-| **notifyLotteryNotificationForResponse**          |  * This will send a notification to selected entrants (by lottery system) if they would like to accept or decline their invitation (we are still waiting on their response)
- | Entrant, EventArrayAdapter                            |
+| **notifyLotteryNotificationForResponse**          |  This will send a notification to selected entrants (by lottery system) if they would like to accept or decline their invitation (we are still waiting on their response) | Entrant, EventArrayAdapter                            |
 
 | **Class Name**     | **Responsibilities**                                                                                     | **Collaborators**                                                                 |
 |--------------------|----------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
