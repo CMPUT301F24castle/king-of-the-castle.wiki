@@ -160,7 +160,7 @@ Pairs: Mako & Bert, TiandraAngela  Diya Jenna
 
 * 2.7.3: As an organiser I want to send a notification to all cancelled entrants (sprint 2\)
 
-### Project Part 3 Meeting Sprint 1 \- October 24, 2024
+### Project Part 3 Meeting \- October 24, 2024
 
 Present:   
 Regrets: 
@@ -213,7 +213,7 @@ Storyboards
 * ADD UML  
 * ADD TESTS
 
-### Project Part 3 Meeting Sprint 4 \- October 31, 2024
+### Project Part 3 Meeting \- October 31, 2024
 
 Present: All  
 Regrets: 
@@ -240,7 +240,7 @@ Adding tests
 * UML, tests, and Javadocs  
   * Have some tests already, and so far they are passing
 
-### Project Part 3 Meeting Sprint 4 \- October 31, 2024
+### Project Part 3 Meeting \- October 31, 2024
 
 Present: All  
 Regrets: 
@@ -293,7 +293,7 @@ Notes
 * Delete waitlist class  
 * Add folder for javadocs 
 
-### Project Part 3 Meeting Sprint 5 \- November 19, 2024
+### Project Part 3 Meeting \- November 19, 2024
 
 Present: Marko, Albert, Tiandra, Jenna  
 Regrets: Diya, Angela
