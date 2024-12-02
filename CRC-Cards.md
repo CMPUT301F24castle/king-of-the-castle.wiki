@@ -1,0 +1,3 @@
+| **Class Name**     | **Responsibilities**                                                                                     | **Collaborators**                                                                 |
+|--------------------|----------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
+| **Event**          | Stores event details: title, description, facility location/name, dates, capacity (max number of participants), Barcode, Waitlist of entrants | Facilities, Barcode, Organizer, entrantList                             |
