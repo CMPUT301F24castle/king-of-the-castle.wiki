@@ -105,6 +105,6 @@
 
 | **Class Name**     | **Responsibilities**                                                                                     | **Collaborators**                                                                 |
 |--------------------|----------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
-| **waitListActivity**          |   Displays wait list and allows entrants to leave event  | Entrant                             |
+| **waitListActivity**          |   Displays wait list and allows entrants to leave event  | EntrantScreen, Entrant                            |
 
 
