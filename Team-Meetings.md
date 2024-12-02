@@ -239,3 +239,126 @@ Adding tests
 
 * UML, tests, and Javadocs  
   * Have some tests already, and so far they are passing
+
+### Project Part 3 Meeting Sprint 4 \- October 31, 2024
+
+Present: All  
+Regrets: 
+
+#### Status Updates
+
+* Everyone working on User Stories, trying to clean up code
+
+#### Issues with Git
+
+* To merge, may have to do git config pull.rebase \= false if having trouble with the fetch head of main branch
+
+#### Adding Javadocs
+
+* Make sure to add for each function that is necessary  
+* More thorough, better understanding of what we did in the future
+
+Adding tests
+
+* Can test getters and setters, better to use espresso tests to test that we are going to the correct screens
+
+#### To do
+
+* UML, tests, and Javadocs  
+  * Have some tests already, and so far they are passing
+
+### Project Part 3 Meeting Sprint 5 \- November 7, 2024
+
+Present: All  
+Regrets: 
+
+#### Status Updates
+
+* Merging and pulling from lots of different branches  
+* Had to use basic data types to work with firebase  
+  * Lots of refactoring  
+* Backlog in progress updated, and user stories for part 3 assigned  
+* UML started
+
+#### ​​To Do
+
+* Rest of UML  
+* Adding to storyboard view notifications screen  
+* Adding more tests  
+* Fine tuning user stories, firebase, etc.
+
+Notes
+
+* [https://developer.android.com/develop/ui/views/notifications/build-notification\#java](https://developer.android.com/develop/ui/views/notifications/build-notification#java)  
+* Delete waitlist class  
+* Add folder for javadocs 
+
+### Project Part 3 Meeting Sprint 5 \- November 19, 2024
+
+Present: Marko, Albert, Tiandra, Jenna  
+Regrets: Diya, Angela
+
+### **Pending User Stories:**
+
+- Fix facility to work the way they want it
+
+#### **Entrant:**
+
+* **1.2.2**: Update information such as name, email, and contact information on my profile.  
+* **1.3.1**: Upload a profile picture for a more personalised experience.  
+* **1.3.2**: Remove a profile picture if needed.  
+* **1.3.3**: Deterministically generate a profile picture from the profile name if no image is uploaded.  
+* **1.4.3**: Opt out of receiving notifications from organisers and admin.  
+* **1.8.1**: Be warned before joining a waiting list that requires geolocation.
+
+#### **Organiser:**
+
+* **2.1.2**: Store the generated QR code in the database. (done)  
+* **2.2.2**: See on a map where entrants joined the event waiting list from.  
+* **2.2.3: Enable or disable the geolocation requirement for an event. (done)**  
+* **2.4.1**: Upload an event poster to provide visual information to entrants. (done)  
+* **2.4.2**: Update an event poster to provide visual information to entrants. (done)  
+* **2.6.1**: View a list of all chosen entrants who are invited to apply.  
+* **2.6.2**: See a list of all cancelled entrants.  
+* **2.6.3**: See a final list of entrants who enrolled for the event.
+
+#### **Admin:**
+
+* **3.1.1**: Remove events. (done)  
+* **3.2.1**: Remove profiles.  
+* **3.3.1**: Remove images.  
+* **3.3.2**: Remove hashed QR code data. (done?)  
+* **3.5.1**: Browse profiles.  
+* **3.6.1**: Browse images.(done)  
+* **3.7.1**: Remove facilities that violate app policy. (done)
+
+- [ ] All users in one list, have isEntrant, isOrganizer and isAdmin field that is true or false  
+- [ ] Change user story so all entrants of an event are shown on a map
+
+Project Meeting 7: November 21, 2024
+
+Present: Angela, Marko, Albert, Tiandra, Jenna Diya
+
+Angela:
+
+- Rename user story classes from the user story number to a descriptive name   
+- UML diagram:  
+  - missing classes and attributes (include all classes and attributes)   
+  - Fix formatting of classes (for a return type, it should include the type of the thing it returns, not the variable name)
+
+Tiandra to work on Google Maps
+
+* Get user location and add it to event in database 
+
+Marko finished 3 user stories 
+
+* To change to completed
+
+Diya implemented some notification things
+
+* Also fixing the waitlist on entrant side  
+* Fixing phone number entry  
+* Angela can help
+
+Jenna to work on image uploads  
+Albert fixing facility (fixed) and some constructors (dont know what is meant by this)
